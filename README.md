@@ -4,6 +4,8 @@
 
 Juliet Chinenye Duru · ORCID [0009-0002-0530-8082](https://orcid.org/0009-0002-0530-8082)
 
+**Dataset:** [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24991904.svg)](https://doi.org/10.5281/zenodo.24991904)
+
 ## Overview
 
 Every project in the UK Government Major Projects Portfolio (GMPP) receives a yearly Delivery Confidence Assessment (DCA), a Green / Amber / Red rating of how likely it is to deliver, together with a written commentary from its department explaining the rating. All of this is published as open data.
