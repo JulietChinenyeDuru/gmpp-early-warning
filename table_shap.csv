@@ -1,0 +1,11 @@
+,mean |SHAP|,higher value →
+Rated Amber (vs Green),0.3497,lowers risk
+Commentary length,0.1706,lowers risk
+Action words,0.1398,raises risk
+Tone (positive − risk),0.126,lowers risk
+Supplier words,0.0946,raises risk
+Hedging words,0.0926,lowers risk
+Positive words,0.0758,lowers risk
+Resourcing words,0.0589,lowers risk
+Dependency words,0.04,raises risk
+Risk words,0.0365,raises risk

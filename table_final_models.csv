@@ -1,0 +1,6 @@
+Model,Time split AUROC,Time split AUPRC,Leave-one-year-out AUROC,Leave-one-year-out AUPRC
+B1 Current rating (baseline),0.658 [0.58–0.74],0.253 [0.16–0.38],0.541 [0.48–0.59],0.236 [0.20–0.28]
+M1 Rating + word lists,0.637 [0.53–0.75],0.301 [0.17–0.46],0.616 [0.57–0.67],0.303 [0.25–0.37]
+M2 Rating + TF-IDF (cleaned text),0.681 [0.58–0.78],0.303 [0.18–0.46],0.638 [0.60–0.68],0.285 [0.24–0.34]
+M3 Rating + embeddings (10 dims),0.751 [0.65–0.84],0.362 [0.24–0.52],0.643 [0.60–0.69],0.281 [0.24–0.34]
+M4 Rating + word lists + embeddings,0.632 [0.54–0.73],0.264 [0.15–0.40],0.628 [0.58–0.67],0.312 [0.26–0.38]

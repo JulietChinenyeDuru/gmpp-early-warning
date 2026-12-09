@@ -326,13 +326,17 @@ def main():
     panel["fell_next_5"] = (panel["next_dca_5"] > panel["dca_5"]).where(
         panel["dca_5"].notna() & panel["next_dca_5"].notna()).astype("float")
 
+    # the official scale changed from five levels to three in the March 2022 release
+    panel["rating_scale"] = panel["snapshot"].map(lambda x: "3-level" if x >= "2022-03" else "5-level")
+    panel["crosses_scale_change"] = (panel["snapshot"] < "2022-03") & (panel["next_snapshot"] >= "2022-03")
+
     for col in ["fy_baseline", "fy_forecast", "fy_variance_pct", "whole_life_cost", "benefits"]:
         if col in panel:
             panel[col + "_num"] = panel[col].map(to_number)
 
     cols = ["snapshot", "project_key", "gmpp_id", "project_name", "department", "category",
             "dca_ipa", "dca_sro", "dca_source", "dca_5", "dca_3",
-            "next_snapshot", "next_gap_months", "next_dca_5", "next_dca_3", "fell_next_5", "fell_next_3",
+            "rating_scale", "crosses_scale_change", "next_snapshot", "next_gap_months", "next_dca_5", "next_dca_3", "fell_next_5", "fell_next_3",
             "dca_commentary", "description", "schedule_narrative", "variance_narrative",
             "wlc_narrative", "benefits_narrative", "start_date", "end_date",
             "fy_baseline_num", "fy_forecast_num", "fy_variance_pct_num", "whole_life_cost_num", "benefits_num",
