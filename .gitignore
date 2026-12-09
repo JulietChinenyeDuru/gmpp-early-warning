@@ -1,0 +1,11 @@
+# Downloaded data (re-create with download_gmpp.py)
+gmpp_data/
+*.zip
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+.DS_Store
